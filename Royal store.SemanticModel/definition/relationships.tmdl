@@ -1,0 +1,20 @@
+relationship 83d6a8a5-f449-47d4-a4f1-d733fcf6da55
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Order Date'
+	toColumn: LocalDateTable_49e7f4c0-1bd1-41c0-a1d8-8acb69e48a32.Date
+
+relationship b8315171-868b-4cac-a31e-5f7427aadc0f
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders.'Ship Date'
+	toColumn: LocalDateTable_5863cce7-4eb1-49e4-a306-d6f82d258cb3.Date
+
+relationship bbf4f173-7f34-4eb3-a412-d6f8e2d529a1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders$FilterDatabase.'Order Date'
+	toColumn: LocalDateTable_6a5f122d-6737-4f74-a002-ba86ecad8c0a.Date
+
+relationship bd6d817b-930d-4b12-aed3-987dd24e9df1
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Orders$FilterDatabase.'Ship Date'
+	toColumn: LocalDateTable_2ac64c4e-dc3c-414d-9a81-2f3572631af4.Date
+

@@ -1,0 +1,31 @@
+table Returns
+	lineageTag: a88dfe79-0291-4b55-b330-6dd74b473ac0
+
+	column Column1
+		dataType: string
+		lineageTag: c3cf467f-50fe-44fa-bdb2-1e737f342545
+		summarizeBy: none
+		sourceColumn: Column1
+
+		annotation SummarizationSetBy = Automatic
+
+	column Column2
+		dataType: string
+		lineageTag: 58961f32-da42-42fb-afee-f7209452e8a6
+		summarizeBy: none
+		sourceColumn: Column2
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Returns = m
+		mode: import
+		source =
+				let
+				    Source = Excel.Workbook(File.Contents("C:\Users\USER\Desktop\oldc\Downloads\Sample - Superstore.xls"), null, true),
+				    Returns1 = Source{[Name="Returns"]}[Data],
+				    #"Changed Type" = Table.TransformColumnTypes(Returns1,{{"Column1", type text}, {"Column2", type text}})
+				in
+				    #"Changed Type"
+
+	annotation PBI_ResultType = Table
+
